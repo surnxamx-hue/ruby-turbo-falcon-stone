@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Nova Hosting",
+      "hasCanvas": false,
+      "bodyTextLen": 280,
+      "bodyTextHash": "adca6670a8096354e86b15344dedeb2dbd8dd7a433909458ec9b9da60778901b",
+      "bodyTextPrefix": "N Nova Bangkok node ภาพรวม เว็บไซต์ แพ็กเกจ การเงิน เดโมแผงควบคุ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Nova Hosting",
+      "hasCanvas": false,
+      "bodyTextLen": 198,
+      "bodyTextHash": "dce2361fd1cd945f9f31a0c71c4967ac10c297dd3b439ba5678ba95cf8cfd40b",
+      "bodyTextPrefix": "Nova Hosting แผงควบคุม log-only พื้นที่รวมบนเครื่องนี้ 860 MB จา",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per /workspace/.grok/skills/og/SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

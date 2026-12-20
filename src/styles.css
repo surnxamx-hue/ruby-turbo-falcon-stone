@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans Thai", "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", "IBM Plex Sans Thai", serif;
+  --color-ink: #1a1612;
+  --color-paper: #f6f1e8;
+  --color-paper-2: #fffaf3;
+  --color-line: #e4dacb;
+  --color-muted: #6d645b;
+  --color-copper: #c45c2a;
+  --color-copper-deep: #8d3d18;
+  --color-ok: #1f6b45;
+  --color-warn: #9a6410;
+  --shadow-card: 0 0 0 1px rgb(28 23 18 / 0.06), 0 1px 2px rgb(28 23 18 / 0.04), 0 12px 32px rgb(28 23 18 / 0.05);
+  --radius: 1rem;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(900px 420px at 100% -10%, rgb(196 92 42 / 0.12), transparent 55%),
+      var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  h1,
+  h2,
+  .display {
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+  }
+  input,
+  select {
+    outline: none;
+  }
+  input:focus,
+  select:focus {
+    box-shadow: 0 0 0 3px rgb(196 92 42 / 0.22);
+    border-color: var(--color-copper);
+  }
+}
+
+.card {
+  background: var(--color-paper-2);
+  box-shadow: var(--shadow-card);
+  border-radius: 1.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
